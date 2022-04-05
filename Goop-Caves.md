@@ -1,4 +1,4 @@
-# The Goop Caves
+# Description
 
 The goop caves are a brand new cave biome in Cave Enhancements, these are a unique interpretation of slime caves. Instead of adding more slime blocks, there's a new variant of the substance known as Goop!
 
