@@ -6,7 +6,7 @@ Goop can be found all over the biome, the floor is very sticky, the ceiling has 
 
 # Obtainables
 
-### Goop Block:
+### Goop Block
 
 The Goop Block is a basic block that slows down the player slightly.
 
